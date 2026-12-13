@@ -4,7 +4,14 @@ PerturbODE is an interpretable Neural ODE framework for joint genetic perturbati
 
 ![PerturbODE main figure](/perturbode.png)
 
-Code with the TF Atlas experiment reproduction will be released soon.
+## Code Availability
+
+This repository contains the code for reproducing the TF Atlas experiments. Code for experiments on simulated data will be made available soon.
+
+## Repository Structure
+
+- [`src_original/`](./src_original/) — A cleaned-up version of the original implementation.
+- [`src_perturbode_tools/`](./src_perturbode_tools/) — A refactored version of the original implementation.
 
 ## Contact
 
