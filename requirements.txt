@@ -1,0 +1,20 @@
+# Python 3.10
+torch==2.2.0
+torchdiffeq==0.2.3
+geomloss==0.2.6
+pykeops==2.3
+numpy==1.26.4
+scipy==1.12.0
+pandas==2.2.0
+anndata==0.11.4
+scanpy==1.11.5
+umap-learn==0.5.11
+scikit-learn==1.7.2
+matplotlib==3.10.8
+seaborn==0.13.2
+psutil==5.9.8
+tqdm==4.66.2
+gseapy==1.1.4      # module enrichment
+networkx==3.2.1    # module visualization
+requests==2.32.3   # GO enrichment
+ipykernel==7.3.0   # running the notebooks

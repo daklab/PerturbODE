@@ -1,0 +1,34 @@
+[project]
+name = "perturbode-code"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "seichang00", email = "seichang00@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "anndata==0.11.4",
+    "geomloss==0.2.6",
+    "gseapy==1.1.4",
+    "ipykernel>=7.3.0",
+    "matplotlib==3.10.8",
+    "networkx==3.2.1",
+    "numpy==1.26.4",
+    "pandas==2.2.0",
+    "psutil==5.9.8",
+    "pykeops==2.3",
+    "requests==2.32.3",
+    "scanpy==1.11.5",
+    "scikit-learn==1.7.2",
+    "scipy==1.12.0",
+    "seaborn==0.13.2",
+    "torch==2.2.0",
+    "torchdiffeq==0.2.3",
+    "tqdm==4.66.2",
+    "umap-learn==0.5.11",
+]
+
+[tool.uv]
+# The code is run as scripts (src/*.py) and notebooks, not installed as a package.
+package = false
