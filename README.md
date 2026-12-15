@@ -15,7 +15,7 @@ This repository contains the code for reproducing the TF Atlas experiments. Code
 
 ## Processed Data 
 
-- Processed data can be found under: https://drive.google.com/drive/folders/17nlkugL064fp2XpPeLwtHLIuRwZu2Uvi?usp=drive_link
+Processed TF Atlas data can be found under: https://drive.google.com/drive/folders/17nlkugL064fp2XpPeLwtHLIuRwZu2Uvi?usp=drive_link
 
 ## Contact
 
